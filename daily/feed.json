@@ -385,19 +385,6 @@
       "level": "A2"
     },
     {
-      "id": "wu-2026-11-22",
-      "title": "Talking about the environment",
-      "date": "2026-11-22",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-22.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-22.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": false,
-      "origFolder": "BBC Real Easy English",
-      "origFolderEn": "BBC Real Easy English",
-      "accent": "british"
-    },
-    {
       "id": "2026-11-22-2",
       "title": "Why sitting is bad for health",
       "date": "2026-11-22",
@@ -408,19 +395,6 @@
       "accent": "british",
       "free": false,
       "level": "B2"
-    },
-    {
-      "id": "wu-2026-11-22-2",
-      "title": "Why sitting is bad for health",
-      "date": "2026-11-22",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-22-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-22-2.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": false,
-      "origFolder": "BBC Learning English",
-      "origFolderEn": "BBC Learning English",
-      "accent": "british"
     },
     {
       "id": "2026-11-21",
@@ -1949,18 +1923,6 @@
       "folder": "脱口秀",
       "folderEn": "Talk Show",
       "free": true
-    },
-    {
-      "id": "2026-09-30",
-      "title": "Talking about teachers",
-      "date": "2026-09-30",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-09-30.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-09-30.json",
-      "folder": "BBC Real Easy English",
-      "folderEn": "BBC Real Easy English",
-      "accent": "british",
-      "free": false,
-      "level": "A2"
     },
     {
       "id": "2026-09-30-2",
