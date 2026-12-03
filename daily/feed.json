@@ -363,19 +363,6 @@
       "level": "B2"
     },
     {
-      "id": "wu-2026-11-25",
-      "title": "Sewing to fight period poverty",
-      "date": "2026-11-25",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-25.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-25.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": false,
-      "origFolder": "BBC Learning English",
-      "origFolderEn": "BBC Learning English",
-      "accent": "british"
-    },
-    {
       "id": "2026-11-25-2",
       "title": "Talking about school",
       "date": "2026-11-25",
@@ -386,19 +373,6 @@
       "accent": "british",
       "free": false,
       "level": "A2"
-    },
-    {
-      "id": "wu-2026-11-25-2",
-      "title": "Talking about school",
-      "date": "2026-11-25",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-25-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-25-2.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": false,
-      "origFolder": "BBC Real Easy English",
-      "origFolderEn": "BBC Real Easy English",
-      "accent": "british"
     },
     {
       "id": "2026-11-24",
@@ -1833,30 +1807,6 @@
       "accent": "american",
       "free": false,
       "level": "C1"
-    },
-    {
-      "id": "2026-10-03-2",
-      "title": "Chocolate: Meet a real Willy Wonka",
-      "date": "2026-10-03",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-03-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-03-2.json",
-      "folder": "BBC Learning English",
-      "folderEn": "BBC Learning English",
-      "accent": "british",
-      "free": false,
-      "level": "B2"
-    },
-    {
-      "id": "2026-10-03-3",
-      "title": "Talking about evenings",
-      "date": "2026-10-03",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-03-3.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-03-3.json",
-      "folder": "BBC Real Easy English",
-      "folderEn": "BBC Real Easy English",
-      "accent": "british",
-      "free": false,
-      "level": "A2"
     },
     {
       "id": "2026-10-03-4",
