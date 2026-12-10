@@ -313,19 +313,6 @@
       "level": "B2"
     },
     {
-      "id": "wu-2026-12-02",
-      "title": "How the language of menus matters",
-      "date": "2026-12-02",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-02.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-02.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": false,
-      "origFolder": "BBC Learning English",
-      "origFolderEn": "BBC Learning English",
-      "accent": "british"
-    },
-    {
       "id": "2026-12-02-2",
       "title": "Talking about social media",
       "date": "2026-12-02",
@@ -336,19 +323,6 @@
       "accent": "british",
       "free": false,
       "level": "A2"
-    },
-    {
-      "id": "wu-2026-12-02-2",
-      "title": "Talking about social media",
-      "date": "2026-12-02",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-02-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-02-2.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": false,
-      "origFolder": "BBC Real Easy English",
-      "origFolderEn": "BBC Real Easy English",
-      "accent": "british"
     },
     {
       "id": "2026-12-01",
