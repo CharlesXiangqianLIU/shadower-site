@@ -313,19 +313,6 @@
       "level": "B2"
     },
     {
-      "id": "wu-2026-12-08",
-      "title": "Our love of pets",
-      "date": "2026-12-08",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-08.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-08.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": false,
-      "origFolder": "BBC Learning English",
-      "origFolderEn": "BBC Learning English",
-      "accent": "british"
-    },
-    {
       "id": "2026-12-08-2",
       "title": "Talking about holidays",
       "date": "2026-12-08",
@@ -336,19 +323,6 @@
       "accent": "british",
       "free": false,
       "level": "A2"
-    },
-    {
-      "id": "wu-2026-12-08-2",
-      "title": "Talking about holidays",
-      "date": "2026-12-08",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-08-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-08-2.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": false,
-      "origFolder": "BBC Real Easy English",
-      "origFolderEn": "BBC Real Easy English",
-      "accent": "british"
     },
     {
       "id": "2026-12-06",
