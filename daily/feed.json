@@ -288,19 +288,6 @@
       "level": "B2"
     },
     {
-      "id": "wu-2026-12-09",
-      "title": "Sexism: Female farmers fighting back",
-      "date": "2026-12-09",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-09.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-09.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": false,
-      "origFolder": "BBC Learning English",
-      "origFolderEn": "BBC Learning English",
-      "accent": "british"
-    },
-    {
       "id": "2026-12-09-2",
       "title": "Talking about friends",
       "date": "2026-12-09",
@@ -311,19 +298,6 @@
       "accent": "british",
       "free": true,
       "level": "A2"
-    },
-    {
-      "id": "wu-2026-12-09-2",
-      "title": "Talking about friends",
-      "date": "2026-12-09",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-09-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-09-2.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": true,
-      "origFolder": "BBC Real Easy English",
-      "origFolderEn": "BBC Real Easy English",
-      "accent": "british"
     },
     {
       "id": "2026-12-08",
