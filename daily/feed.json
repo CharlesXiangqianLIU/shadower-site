@@ -263,19 +263,6 @@
       "level": "B2"
     },
     {
-      "id": "wu-2026-12-10",
-      "title": "Learning lessons from the Moon",
-      "date": "2026-12-10",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-10.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-10.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": false,
-      "origFolder": "BBC Learning English",
-      "origFolderEn": "BBC Learning English",
-      "accent": "british"
-    },
-    {
       "id": "2026-12-10-2",
       "title": "Talking about food",
       "date": "2026-12-10",
@@ -286,19 +273,6 @@
       "accent": "british",
       "free": true,
       "level": "A2"
-    },
-    {
-      "id": "wu-2026-12-10-2",
-      "title": "Talking about food",
-      "date": "2026-12-10",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-10-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-10-2.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": true,
-      "origFolder": "BBC Real Easy English",
-      "origFolderEn": "BBC Real Easy English",
-      "accent": "british"
     },
     {
       "id": "2026-12-09",
