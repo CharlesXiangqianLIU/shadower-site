@@ -238,19 +238,6 @@
       "level": "B2"
     },
     {
-      "id": "wu-2026-12-12",
-      "title": "Can we live without plastic?",
-      "date": "2026-12-12",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-12.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-12.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": false,
-      "origFolder": "BBC Learning English",
-      "origFolderEn": "BBC Learning English",
-      "accent": "british"
-    },
-    {
       "id": "2026-12-12-2",
       "title": "Talking about organising",
       "date": "2026-12-12",
@@ -261,19 +248,6 @@
       "accent": "british",
       "free": true,
       "level": "A2"
-    },
-    {
-      "id": "wu-2026-12-12-2",
-      "title": "Talking about organising",
-      "date": "2026-12-12",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-12-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-12-2.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": true,
-      "origFolder": "BBC Real Easy English",
-      "origFolderEn": "BBC Real Easy English",
-      "accent": "british"
     },
     {
       "id": "2026-12-11",
