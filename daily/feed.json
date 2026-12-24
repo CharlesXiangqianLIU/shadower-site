@@ -138,19 +138,6 @@
       "level": "B2"
     },
     {
-      "id": "wu-2026-12-16",
-      "title": "Mystery flying objects",
-      "date": "2026-12-16",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-16.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-16.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": true,
-      "origFolder": "BBC Learning English",
-      "origFolderEn": "BBC Learning English",
-      "accent": "british"
-    },
-    {
       "id": "2026-12-15",
       "title": "Social media and teenage health",
       "date": "2026-12-15",
@@ -1863,30 +1850,6 @@
       "accent": "american",
       "free": false,
       "level": "C1"
-    },
-    {
-      "id": "2026-10-24-2",
-      "title": "Why do people buy gold?",
-      "date": "2026-10-24",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-24-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-24-2.json",
-      "folder": "BBC Learning English",
-      "folderEn": "BBC Learning English",
-      "accent": "british",
-      "free": false,
-      "level": "B2"
-    },
-    {
-      "id": "2026-10-24-3",
-      "title": "Talking about British landmarks",
-      "date": "2026-10-24",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-24-3.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-24-3.json",
-      "folder": "BBC Real Easy English",
-      "folderEn": "BBC Real Easy English",
-      "accent": "british",
-      "free": false,
-      "level": "A2"
     },
     {
       "id": "2026-10-24-4",
