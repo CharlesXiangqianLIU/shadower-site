@@ -1,6 +1,28 @@
 {
   "lessons": [
     {
+      "id": "2026-12-24",
+      "title": "韩裔美国演员含泪谈梁杰财案",
+      "date": "2026-12-24",
+      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-24.m4a",
+      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-24.json",
+      "folder": "脱口秀",
+      "folderEn": "Talk Show",
+      "free": true
+    },
+    {
+      "id": "wu-2026-12-24",
+      "title": "韩裔美国演员含泪谈梁杰财案",
+      "date": "2026-12-24",
+      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-24.m4a",
+      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-24.json",
+      "folder": "每周更新",
+      "folderEn": "Weekly Update",
+      "free": true,
+      "origFolder": "脱口秀",
+      "origFolderEn": "Talk Show"
+    },
+    {
       "id": "2026-12-20",
       "title": "Ways to live for 100 years",
       "date": "2026-12-20",
