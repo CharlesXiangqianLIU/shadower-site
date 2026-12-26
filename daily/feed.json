@@ -88,6 +88,28 @@
       "accent": "american"
     },
     {
+      "id": "2026-12-26-4",
+      "title": "那个拿命拍戏的港片年代",
+      "date": "2026-12-26",
+      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-26-4.m4a",
+      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-26-4.json",
+      "folder": "脱口秀",
+      "folderEn": "Talk Show",
+      "free": true
+    },
+    {
+      "id": "wu-2026-12-26-4",
+      "title": "那个拿命拍戏的港片年代",
+      "date": "2026-12-26",
+      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-26-4.m4a",
+      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-26-4.json",
+      "folder": "每周更新",
+      "folderEn": "Weekly Update",
+      "free": true,
+      "origFolder": "脱口秀",
+      "origFolderEn": "Talk Show"
+    },
+    {
       "id": "2026-12-25",
       "title": "What Is the healthiest way to prepare vegetables?",
       "date": "2026-12-25",
