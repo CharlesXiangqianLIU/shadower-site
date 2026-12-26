@@ -185,19 +185,6 @@
       "level": "B2"
     },
     {
-      "id": "wu-2026-12-18",
-      "title": "How to enjoy winter",
-      "date": "2026-12-18",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-18.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-18.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": true,
-      "origFolder": "BBC Learning English",
-      "origFolderEn": "BBC Learning English",
-      "accent": "british"
-    },
-    {
       "id": "2026-12-17",
       "title": "Elephant-proof farming",
       "date": "2026-12-17",
@@ -1862,30 +1849,6 @@
       "accent": "american",
       "free": false,
       "level": "B1"
-    },
-    {
-      "id": "2026-10-26-2",
-      "title": "Why we love dumplings",
-      "date": "2026-10-26",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-26-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-26-2.json",
-      "folder": "BBC Learning English",
-      "folderEn": "BBC Learning English",
-      "accent": "british",
-      "free": false,
-      "level": "B2"
-    },
-    {
-      "id": "2026-10-26-3",
-      "title": "Talking about money",
-      "date": "2026-10-26",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-26-3.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-26-3.json",
-      "folder": "BBC Real Easy English",
-      "folderEn": "BBC Real Easy English",
-      "accent": "british",
-      "free": false,
-      "level": "A2"
     },
     {
       "id": "2026-10-24",
