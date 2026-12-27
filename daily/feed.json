@@ -110,6 +110,18 @@
       "origFolderEn": "Talk Show"
     },
     {
+      "id": "2026-12-26-3b",
+      "title": "Learn Some 'Wave' Expressions",
+      "date": "2026-12-26",
+      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-26-3.m4a",
+      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-26-3b.json",
+      "folder": "VOA Words and Their Stories",
+      "folderEn": "VOA Words and Their Stories",
+      "accent": "american",
+      "free": true,
+      "level": "B2"
+    },
+    {
       "id": "2026-12-25",
       "title": "What Is the healthiest way to prepare vegetables?",
       "date": "2026-12-25",
@@ -244,19 +256,6 @@
       "level": "B2"
     },
     {
-      "id": "wu-2026-12-19",
-      "title": "Should we farm octopus?",
-      "date": "2026-12-19",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-19.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-19.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": true,
-      "origFolder": "BBC Learning English",
-      "origFolderEn": "BBC Learning English",
-      "accent": "british"
-    },
-    {
       "id": "2026-12-19-2",
       "title": "Talking about Christmas",
       "date": "2026-12-19",
@@ -267,19 +266,6 @@
       "accent": "british",
       "free": true,
       "level": "A2"
-    },
-    {
-      "id": "wu-2026-12-19-2",
-      "title": "Talking about Christmas",
-      "date": "2026-12-19",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-19-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-19-2.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": true,
-      "origFolder": "BBC Real Easy English",
-      "origFolderEn": "BBC Real Easy English",
-      "accent": "british"
     },
     {
       "id": "2026-12-18",
@@ -1890,30 +1876,6 @@
       "level": "C1"
     },
     {
-      "id": "2026-10-27-2",
-      "title": "Kids and climate change",
-      "date": "2026-10-27",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-27-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-27-2.json",
-      "folder": "BBC Learning English",
-      "folderEn": "BBC Learning English",
-      "accent": "british",
-      "free": false,
-      "level": "B2"
-    },
-    {
-      "id": "2026-10-27-3",
-      "title": "Talking about relationships",
-      "date": "2026-10-27",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-27-3.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-27-3.json",
-      "folder": "BBC Real Easy English",
-      "folderEn": "BBC Real Easy English",
-      "accent": "british",
-      "free": false,
-      "level": "A2"
-    },
-    {
       "id": "2026-10-27-4",
       "title": "Sometimes Help Is Just 'A Phone Call Away'",
       "date": "2026-10-27",
@@ -1934,7 +1896,7 @@
       "folder": "VOA Words and Their Stories",
       "folderEn": "VOA Words and Their Stories",
       "accent": "american",
-      "free": true,
+      "free": false,
       "level": "B2"
     },
     {
@@ -8076,34 +8038,6 @@
         6.124,
         3.922,
         1.841
-      ]
-    },
-    {
-      "id": "2026-07-21-74",
-      "title": "安妮海瑟薇在梅姨面前彻底聊崩",
-      "date": "2026-07-21",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-07-21-74.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-07-21-74.json",
-      "folder": "脱口秀",
-      "free": true,
-      "folderEn": "Talk Show",
-      "durations": [
-        2.191,
-        2.261,
-        1.36,
-        1.441,
-        1.46,
-        3.682,
-        5.522,
-        1.421,
-        3.501,
-        1.24,
-        3.741,
-        7.203,
-        1.84,
-        3.422,
-        7.703,
-        1.58
       ]
     },
     {
