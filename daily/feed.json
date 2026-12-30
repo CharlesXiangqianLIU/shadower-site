@@ -1893,30 +1893,6 @@
       "level": "B1"
     },
     {
-      "id": "2026-10-30-2",
-      "title": "Is aircon the answer to a heating world?",
-      "date": "2026-10-30",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-30-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-30-2.json",
-      "folder": "BBC Learning English",
-      "folderEn": "BBC Learning English",
-      "accent": "british",
-      "free": false,
-      "level": "B2"
-    },
-    {
-      "id": "2026-10-30-3",
-      "title": "Talking about wishes",
-      "date": "2026-10-30",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-30-3.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-10-30-3.json",
-      "folder": "BBC Real Easy English",
-      "folderEn": "BBC Real Easy English",
-      "accent": "british",
-      "free": false,
-      "level": "A2"
-    },
-    {
       "id": "2026-10-29",
       "title": "'Benito Cereno,' by Herman Melville, Part Three",
       "date": "2026-10-29",
@@ -8153,26 +8129,6 @@
         1.6,
         2.481,
         1.521
-      ]
-    },
-    {
-      "id": "2026-07-21-73",
-      "title": "英国人也听不懂他说话",
-      "date": "2026-07-21",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-07-21-73.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-07-21-73.json",
-      "folder": "脱口秀",
-      "free": true,
-      "folderEn": "Talk Show",
-      "durations": [
-        1.691,
-        1.561,
-        2.101,
-        1.101,
-        3.462,
-        6.124,
-        3.922,
-        1.841
       ]
     },
     {
