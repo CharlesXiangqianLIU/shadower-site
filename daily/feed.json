@@ -26,6 +26,43 @@
       "accent": "american"
     },
     {
+      "id": "2026-12-31b",
+      "title": "'Feathertop,' by Nathaniel Hawthorne",
+      "date": "2026-12-31",
+      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-31.m4a",
+      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-31b.json",
+      "folder": "VOA American Stories",
+      "folderEn": "VOA American Stories",
+      "accent": "american",
+      "free": true,
+      "level": "C1"
+    },
+    {
+      "id": "2026-12-31-2",
+      "title": "How fans talk about their passions",
+      "date": "2026-12-31",
+      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-31-2.m4a",
+      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-31-2.json",
+      "folder": "BBC Learning English",
+      "folderEn": "BBC Learning English",
+      "accent": "british",
+      "free": true,
+      "level": "B2"
+    },
+    {
+      "id": "wu-2026-12-31-2",
+      "title": "How fans talk about their passions",
+      "date": "2026-12-31",
+      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-31-2.m4a",
+      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-31-2.json",
+      "folder": "每周更新",
+      "folderEn": "Weekly Update",
+      "free": true,
+      "origFolder": "BBC Learning English",
+      "origFolderEn": "BBC Learning English",
+      "accent": "british"
+    },
+    {
       "id": "2026-12-29",
       "title": "'Paul Bunyan,' An American Folk Tale",
       "date": "2026-12-29",
@@ -376,7 +413,7 @@
       "folder": "BBC Learning English",
       "folderEn": "BBC Learning English",
       "accent": "british",
-      "free": true,
+      "free": false,
       "level": "B2"
     },
     {
@@ -387,7 +424,7 @@
       "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-25-2.json",
       "folder": "每周更新",
       "folderEn": "Weekly Update",
-      "free": true,
+      "free": false,
       "origFolder": "BBC Learning English",
       "origFolderEn": "BBC Learning English",
       "accent": "british"
@@ -1620,7 +1657,7 @@
       "folder": "VOA American Stories",
       "folderEn": "VOA American Stories",
       "accent": "american",
-      "free": true,
+      "free": false,
       "level": "C1"
     },
     {
