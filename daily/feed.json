@@ -524,18 +524,6 @@
       "free": true
     },
     {
-      "id": "wu-2026-12-24",
-      "title": "韩裔美国演员含泪谈梁杰财案",
-      "date": "2026-12-24",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-24.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-24.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": true,
-      "origFolder": "脱口秀",
-      "origFolderEn": "Talk Show"
-    },
-    {
       "id": "2026-12-20",
       "title": "Ways to live for 100 years",
       "date": "2026-12-20",
@@ -1901,30 +1889,6 @@
       "date": "2026-11-02",
       "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-02-3.m4a",
       "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-02-3.json",
-      "folder": "BBC Real Easy English",
-      "folderEn": "BBC Real Easy English",
-      "accent": "british",
-      "free": false,
-      "level": "A2"
-    },
-    {
-      "id": "2026-11-01",
-      "title": "Why read books, not screens?",
-      "date": "2026-11-01",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-01.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-01.json",
-      "folder": "BBC Learning English",
-      "folderEn": "BBC Learning English",
-      "accent": "british",
-      "free": false,
-      "level": "B2"
-    },
-    {
-      "id": "2026-11-01-2",
-      "title": "Talking about communication",
-      "date": "2026-11-01",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-01-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-01-2.json",
       "folder": "BBC Real Easy English",
       "folderEn": "BBC Real Easy English",
       "accent": "british",
@@ -8198,34 +8162,6 @@
         7.642,
         2.38,
         2.001
-      ]
-    },
-    {
-      "id": "2026-07-21-72",
-      "title": "韩国:全球顶流也得当兵",
-      "date": "2026-07-21",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-07-21-72.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-07-21-72.json",
-      "folder": "脱口秀",
-      "free": true,
-      "folderEn": "Talk Show",
-      "durations": [
-        1.721,
-        2.06,
-        4.022,
-        0.66,
-        2.061,
-        2.84,
-        1.76,
-        4.321,
-        2.401,
-        4.102,
-        1.741,
-        1.38,
-        2.12,
-        1.6,
-        2.481,
-        1.521
       ]
     },
     {
