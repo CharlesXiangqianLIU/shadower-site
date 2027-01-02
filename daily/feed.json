@@ -1,6 +1,31 @@
 {
   "lessons": [
     {
+      "id": "2027-01-02",
+      "title": "'A White Heron,' by Sarah Orne Jewett",
+      "date": "2027-01-02",
+      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2027-01-02.m4a",
+      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2027-01-02.json",
+      "folder": "VOA American Stories·进阶版",
+      "folderEn": "VOA American Stories",
+      "accent": "american",
+      "free": true,
+      "level": "C1"
+    },
+    {
+      "id": "wu-2027-01-02",
+      "title": "'A White Heron,' by Sarah Orne Jewett",
+      "date": "2027-01-02",
+      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2027-01-02.m4a",
+      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2027-01-02.json",
+      "folder": "每周更新",
+      "folderEn": "Weekly Update",
+      "free": true,
+      "origFolder": "VOA American Stories·进阶版",
+      "origFolderEn": "VOA American Stories",
+      "accent": "american"
+    },
+    {
       "id": "2027-01-01",
       "title": "Danish-Swedish Farmdog Is American Kennel Club’s Newest Breed",
       "date": "2027-01-01",
@@ -1610,7 +1635,7 @@
       "folder": "VOA American Stories·进阶版",
       "folderEn": "VOA American Stories",
       "accent": "american",
-      "free": true,
+      "free": false,
       "level": "C1"
     },
     {
