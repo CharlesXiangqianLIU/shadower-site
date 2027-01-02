@@ -526,19 +526,6 @@
       "level": "B1"
     },
     {
-      "id": "wu-2026-12-25",
-      "title": "What Is the healthiest way to prepare vegetables?",
-      "date": "2026-12-25",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-25.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-25.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": true,
-      "origFolder": "VOA Intermediate",
-      "origFolderEn": "VOA Intermediate",
-      "accent": "american"
-    },
-    {
       "id": "2026-12-25-2",
       "title": "What makes a good gift?",
       "date": "2026-12-25",
@@ -551,19 +538,6 @@
       "level": "B2"
     },
     {
-      "id": "wu-2026-12-25-2",
-      "title": "What makes a good gift?",
-      "date": "2026-12-25",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-25-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-25-2.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": false,
-      "origFolder": "BBC Learning English",
-      "origFolderEn": "BBC Learning English",
-      "accent": "british"
-    },
-    {
       "id": "2026-12-25-3",
       "title": "Talking about family gatherings",
       "date": "2026-12-25",
@@ -574,19 +548,6 @@
       "accent": "british",
       "free": true,
       "level": "A2"
-    },
-    {
-      "id": "wu-2026-12-25-3",
-      "title": "Talking about family gatherings",
-      "date": "2026-12-25",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-25-3.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-12-25-3.json",
-      "folder": "每周更新",
-      "folderEn": "Weekly Update",
-      "free": true,
-      "origFolder": "BBC Real Easy English",
-      "origFolderEn": "BBC Real Easy English",
-      "accent": "british"
     },
     {
       "id": "2026-12-24",
@@ -1945,30 +1906,6 @@
       "accent": "american",
       "free": false,
       "level": "B1"
-    },
-    {
-      "id": "2026-11-02-2",
-      "title": "The school that puts the kids in charge",
-      "date": "2026-11-02",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-02-2.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-02-2.json",
-      "folder": "BBC Learning English",
-      "folderEn": "BBC Learning English",
-      "accent": "british",
-      "free": false,
-      "level": "B2"
-    },
-    {
-      "id": "2026-11-02-3",
-      "title": "Talking about your house",
-      "date": "2026-11-02",
-      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-02-3.m4a",
-      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2026-11-02-3.json",
-      "folder": "BBC Real Easy English",
-      "folderEn": "BBC Real Easy English",
-      "accent": "british",
-      "free": false,
-      "level": "A2"
     },
     {
       "id": "2026-10-31",
