@@ -76,6 +76,40 @@
       "accent": "american"
     },
     {
+      "id": "2027-01-02-3b",
+      "title": "Are You Strong 'Out of the Gate'?",
+      "date": "2027-01-02",
+      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2027-01-02-3.m4a",
+      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2027-01-02-3b.json",
+      "folder": "VOA Words and Their Stories",
+      "folderEn": "VOA Words and Their Stories",
+      "accent": "american",
+      "free": true,
+      "level": "B2"
+    },
+    {
+      "id": "2027-01-02-4",
+      "title": "Jennie最爱的食物",
+      "date": "2027-01-02",
+      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2027-01-02-4.m4a",
+      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2027-01-02-4.json",
+      "folder": "脱口秀",
+      "folderEn": "Talk Show",
+      "free": true
+    },
+    {
+      "id": "wu-2027-01-02-4",
+      "title": "Jennie最爱的食物",
+      "date": "2027-01-02",
+      "audio": "https://charlesxiangqianliu.github.io/shadower-site/daily/2027-01-02-4.m4a",
+      "sentences_url": "https://charlesxiangqianliu.github.io/shadower-site/daily/2027-01-02-4.json",
+      "folder": "每周更新",
+      "folderEn": "Weekly Update",
+      "free": true,
+      "origFolder": "脱口秀",
+      "origFolderEn": "Talk Show"
+    },
+    {
       "id": "2027-01-01",
       "title": "Danish-Swedish Farmdog Is American Kennel Club’s Newest Breed",
       "date": "2027-01-01",
@@ -1745,7 +1779,7 @@
       "folder": "VOA Words and Their Stories",
       "folderEn": "VOA Words and Their Stories",
       "accent": "american",
-      "free": true,
+      "free": false,
       "level": "B2"
     },
     {
